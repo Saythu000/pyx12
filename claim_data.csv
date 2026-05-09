@@ -1,0 +1,2 @@
+planMemberID,memberFirstName,memberLastName,ClaimNumber,ClaimAmount,DiagnosisCode,ServiceDate,ProcedureCode
+987654321,JOHN,DOE,CLM12345,150,E119,20230418,99213
