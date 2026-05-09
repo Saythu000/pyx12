@@ -1,0 +1,1147 @@
+{
+    "x12_version": "00501",
+    "transaction_type": "837",
+    "functional_group": "HC",
+    "interchange": {
+        "sender_id": "1234567890",
+        "sender_qualifier": "ZZ",
+        "receiver_id": "0987654321",
+        "receiver_qualifier": "ZZ",
+        "date": "230418",
+        "time": "1230",
+        "control_number": "000000001",
+        "version": "00501",
+        "test_indicator": "T"
+    },
+    "functional_groups": [
+        {
+            "functional_id": "HC",
+            "sender_code": "1234567890",
+            "receiver_code": "0987654321",
+            "date": "20230418",
+            "time": "1230",
+            "control_number": "1",
+            "version": "005010X222A1"
+        }
+    ],
+    "transactions": [
+        {
+            "transaction_type": "837",
+            "control_number": "0001",
+            "implementation": "005010X222A1",
+            "segments": [
+                {
+                    "segment_id": "ST",
+                    "x12_path": "/ISA_LOOP/GS_LOOP/ST_LOOP/ST",
+                    "elements": {
+                        "ST01": "837",
+                        "ST02": "0001",
+                        "ST03": "005010X222A1"
+                    },
+                    "segment_name": "Transaction Set Header",
+                    "loop_id": "ST_LOOP",
+                    "loop_name": "Transaction Set Header",
+                    "loop_usage": "R"
+                },
+                {
+                    "segment_id": "BHT",
+                    "x12_path": "/ISA_LOOP/GS_LOOP/ST_LOOP/ST",
+                    "elements": {
+                        "BHT01": "0019",
+                        "BHT02": "00",
+                        "BHT03": "0123",
+                        "BHT04": "20230418",
+                        "BHT05": "1230",
+                        "BHT06": "CH"
+                    },
+                    "segment_name": "Transaction Set Header",
+                    "loop_id": "ST_LOOP",
+                    "loop_name": "Transaction Set Header",
+                    "loop_usage": "R"
+                },
+                {
+                    "segment_id": "NM1",
+                    "x12_path": "/ISA_LOOP/GS_LOOP/ST_LOOP/ST",
+                    "elements": {
+                        "NM101": "41",
+                        "NM102": "2",
+                        "NM103": "SENDER NAME",
+                        "NM104": "",
+                        "NM105": "",
+                        "NM106": "",
+                        "NM107": "",
+                        "NM108": "46",
+                        "NM109": "1234567893"
+                    },
+                    "segment_name": "Transaction Set Header",
+                    "loop_id": "ST_LOOP",
+                    "loop_name": "Transaction Set Header",
+                    "loop_usage": "R"
+                },
+                {
+                    "segment_id": "PER",
+                    "x12_path": "/ISA_LOOP/GS_LOOP/ST_LOOP/ST",
+                    "elements": {
+                        "PER01": "IC",
+                        "PER02": "SENDER CONTACT",
+                        "PER03": "TE",
+                        "PER04": "5555555555"
+                    },
+                    "segment_name": "Transaction Set Header",
+                    "loop_id": "ST_LOOP",
+                    "loop_name": "Transaction Set Header",
+                    "loop_usage": "R"
+                },
+                {
+                    "segment_id": "NM1",
+                    "x12_path": "/ISA_LOOP/GS_LOOP/ST_LOOP/ST",
+                    "elements": {
+                        "NM101": "40",
+                        "NM102": "2",
+                        "NM103": "RECEIVER NAME",
+                        "NM104": "",
+                        "NM105": "",
+                        "NM106": "",
+                        "NM107": "",
+                        "NM108": "46",
+                        "NM109": "9876543210"
+                    },
+                    "segment_name": "Transaction Set Header",
+                    "loop_id": "ST_LOOP",
+                    "loop_name": "Transaction Set Header",
+                    "loop_usage": "R"
+                },
+                {
+                    "segment_id": "HL",
+                    "x12_path": "/ISA_LOOP/GS_LOOP/ST_LOOP/ST",
+                    "elements": {
+                        "HL01": "1",
+                        "HL02": "",
+                        "HL03": "20",
+                        "HL04": "1"
+                    },
+                    "segment_name": "Transaction Set Header",
+                    "loop_id": "ST_LOOP",
+                    "loop_name": "Transaction Set Header",
+                    "loop_usage": "R",
+                    "hierarchical_context": {
+                        "hl_id": "1",
+                        "hl_parent": "",
+                        "hl_level": "20",
+                        "hl_level_name": "Information Source",
+                        "hl_path": [
+                            "1"
+                        ]
+                    }
+                },
+                {
+                    "segment_id": "PRV",
+                    "x12_path": "/ISA_LOOP/GS_LOOP/ST_LOOP/ST",
+                    "elements": {
+                        "PRV01": "BI",
+                        "PRV02": "PXC",
+                        "PRV03": "207Q00000X"
+                    },
+                    "segment_name": "Transaction Set Header",
+                    "loop_id": "ST_LOOP",
+                    "loop_name": "Transaction Set Header",
+                    "loop_usage": "R",
+                    "hierarchical_context": {
+                        "hl_id": "1",
+                        "hl_parent": "",
+                        "hl_level": "20",
+                        "hl_level_name": "Information Source",
+                        "hl_path": [
+                            "1"
+                        ]
+                    }
+                },
+                {
+                    "segment_id": "NM1",
+                    "x12_path": "/ISA_LOOP/GS_LOOP/ST_LOOP/ST",
+                    "elements": {
+                        "NM101": "85",
+                        "NM102": "2",
+                        "NM103": "BILLING PROVIDER",
+                        "NM104": "",
+                        "NM105": "",
+                        "NM106": "",
+                        "NM107": "",
+                        "NM108": "XX",
+                        "NM109": "1234567893"
+                    },
+                    "segment_name": "Transaction Set Header",
+                    "loop_id": "ST_LOOP",
+                    "loop_name": "Transaction Set Header",
+                    "loop_usage": "R",
+                    "hierarchical_context": {
+                        "hl_id": "1",
+                        "hl_parent": "",
+                        "hl_level": "20",
+                        "hl_level_name": "Information Source",
+                        "hl_path": [
+                            "1"
+                        ]
+                    }
+                },
+                {
+                    "segment_id": "N3",
+                    "x12_path": "/ISA_LOOP/GS_LOOP/ST_LOOP/ST",
+                    "elements": {
+                        "N301": "123 MAIN ST"
+                    },
+                    "segment_name": "Transaction Set Header",
+                    "loop_id": "ST_LOOP",
+                    "loop_name": "Transaction Set Header",
+                    "loop_usage": "R",
+                    "hierarchical_context": {
+                        "hl_id": "1",
+                        "hl_parent": "",
+                        "hl_level": "20",
+                        "hl_level_name": "Information Source",
+                        "hl_path": [
+                            "1"
+                        ]
+                    }
+                },
+                {
+                    "segment_id": "N4",
+                    "x12_path": "/ISA_LOOP/GS_LOOP/ST_LOOP/ST",
+                    "elements": {
+                        "N401": "ANYTOWN",
+                        "N402": "NY",
+                        "N403": "12345"
+                    },
+                    "segment_name": "Transaction Set Header",
+                    "loop_id": "ST_LOOP",
+                    "loop_name": "Transaction Set Header",
+                    "loop_usage": "R",
+                    "hierarchical_context": {
+                        "hl_id": "1",
+                        "hl_parent": "",
+                        "hl_level": "20",
+                        "hl_level_name": "Information Source",
+                        "hl_path": [
+                            "1"
+                        ]
+                    }
+                },
+                {
+                    "segment_id": "REF",
+                    "x12_path": "/ISA_LOOP/GS_LOOP/ST_LOOP/ST",
+                    "elements": {
+                        "REF01": "EI",
+                        "REF02": "123456789"
+                    },
+                    "segment_name": "Transaction Set Header",
+                    "loop_id": "ST_LOOP",
+                    "loop_name": "Transaction Set Header",
+                    "loop_usage": "R",
+                    "hierarchical_context": {
+                        "hl_id": "1",
+                        "hl_parent": "",
+                        "hl_level": "20",
+                        "hl_level_name": "Information Source",
+                        "hl_path": [
+                            "1"
+                        ]
+                    }
+                },
+                {
+                    "segment_id": "HL",
+                    "x12_path": "/ISA_LOOP/GS_LOOP/ST_LOOP/ST",
+                    "elements": {
+                        "HL01": "2",
+                        "HL02": "1",
+                        "HL03": "22",
+                        "HL04": "0"
+                    },
+                    "segment_name": "Transaction Set Header",
+                    "loop_id": "ST_LOOP",
+                    "loop_name": "Transaction Set Header",
+                    "loop_usage": "R",
+                    "hierarchical_context": {
+                        "hl_id": "2",
+                        "hl_parent": "1",
+                        "hl_level": "22",
+                        "hl_level_name": "Subscriber",
+                        "hl_path": [
+                            "1",
+                            "2"
+                        ]
+                    }
+                },
+                {
+                    "segment_id": "SBR",
+                    "x12_path": "/ISA_LOOP/GS_LOOP/ST_LOOP/ST",
+                    "elements": {
+                        "SBR01": "P",
+                        "SBR02": "18",
+                        "SBR03": "",
+                        "SBR04": "",
+                        "SBR05": "",
+                        "SBR06": "",
+                        "SBR07": "",
+                        "SBR08": "",
+                        "SBR09": "CI"
+                    },
+                    "segment_name": "Transaction Set Header",
+                    "loop_id": "ST_LOOP",
+                    "loop_name": "Transaction Set Header",
+                    "loop_usage": "R",
+                    "hierarchical_context": {
+                        "hl_id": "2",
+                        "hl_parent": "1",
+                        "hl_level": "22",
+                        "hl_level_name": "Subscriber",
+                        "hl_path": [
+                            "1",
+                            "2"
+                        ]
+                    }
+                },
+                {
+                    "segment_id": "NM1",
+                    "x12_path": "/ISA_LOOP/GS_LOOP/ST_LOOP/ST",
+                    "elements": {
+                        "NM101": "IL",
+                        "NM102": "1",
+                        "NM103": "DOE",
+                        "NM104": "JOHN",
+                        "NM105": "",
+                        "NM106": "",
+                        "NM107": "",
+                        "NM108": "MI",
+                        "NM109": "987654321"
+                    },
+                    "segment_name": "Transaction Set Header",
+                    "loop_id": "ST_LOOP",
+                    "loop_name": "Transaction Set Header",
+                    "loop_usage": "R",
+                    "hierarchical_context": {
+                        "hl_id": "2",
+                        "hl_parent": "1",
+                        "hl_level": "22",
+                        "hl_level_name": "Subscriber",
+                        "hl_path": [
+                            "1",
+                            "2"
+                        ]
+                    }
+                },
+                {
+                    "segment_id": "N3",
+                    "x12_path": "/ISA_LOOP/GS_LOOP/ST_LOOP/ST",
+                    "elements": {
+                        "N301": "456 OAK AVE"
+                    },
+                    "segment_name": "Transaction Set Header",
+                    "loop_id": "ST_LOOP",
+                    "loop_name": "Transaction Set Header",
+                    "loop_usage": "R",
+                    "hierarchical_context": {
+                        "hl_id": "2",
+                        "hl_parent": "1",
+                        "hl_level": "22",
+                        "hl_level_name": "Subscriber",
+                        "hl_path": [
+                            "1",
+                            "2"
+                        ]
+                    }
+                },
+                {
+                    "segment_id": "N4",
+                    "x12_path": "/ISA_LOOP/GS_LOOP/ST_LOOP/ST",
+                    "elements": {
+                        "N401": "SOMETOWN",
+                        "N402": "NY",
+                        "N403": "67890"
+                    },
+                    "segment_name": "Transaction Set Header",
+                    "loop_id": "ST_LOOP",
+                    "loop_name": "Transaction Set Header",
+                    "loop_usage": "R",
+                    "hierarchical_context": {
+                        "hl_id": "2",
+                        "hl_parent": "1",
+                        "hl_level": "22",
+                        "hl_level_name": "Subscriber",
+                        "hl_path": [
+                            "1",
+                            "2"
+                        ]
+                    }
+                },
+                {
+                    "segment_id": "DMG",
+                    "x12_path": "/ISA_LOOP/GS_LOOP/ST_LOOP/ST",
+                    "elements": {
+                        "DMG01": "D8",
+                        "DMG02": "19800101",
+                        "DMG03": "M"
+                    },
+                    "segment_name": "Transaction Set Header",
+                    "loop_id": "ST_LOOP",
+                    "loop_name": "Transaction Set Header",
+                    "loop_usage": "R",
+                    "hierarchical_context": {
+                        "hl_id": "2",
+                        "hl_parent": "1",
+                        "hl_level": "22",
+                        "hl_level_name": "Subscriber",
+                        "hl_path": [
+                            "1",
+                            "2"
+                        ]
+                    }
+                },
+                {
+                    "segment_id": "NM1",
+                    "x12_path": "/ISA_LOOP/GS_LOOP/ST_LOOP/ST",
+                    "elements": {
+                        "NM101": "PR",
+                        "NM102": "2",
+                        "NM103": "PAYER NAME",
+                        "NM104": "",
+                        "NM105": "",
+                        "NM106": "",
+                        "NM107": "",
+                        "NM108": "PI",
+                        "NM109": "12345"
+                    },
+                    "segment_name": "Transaction Set Header",
+                    "loop_id": "ST_LOOP",
+                    "loop_name": "Transaction Set Header",
+                    "loop_usage": "R",
+                    "hierarchical_context": {
+                        "hl_id": "2",
+                        "hl_parent": "1",
+                        "hl_level": "22",
+                        "hl_level_name": "Subscriber",
+                        "hl_path": [
+                            "1",
+                            "2"
+                        ]
+                    }
+                },
+                {
+                    "segment_id": "CLM",
+                    "x12_path": "/ISA_LOOP/GS_LOOP/ST_LOOP/ST",
+                    "elements": {
+                        "CLM01": "CLM12345",
+                        "CLM02": "150",
+                        "CLM03": "",
+                        "CLM04": "",
+                        "CLM05": {
+                            "components": [
+                                "11",
+                                "B",
+                                "1"
+                            ],
+                            "composite": true
+                        },
+                        "CLM06": "Y",
+                        "CLM07": "A",
+                        "CLM08": "Y",
+                        "CLM09": "I"
+                    },
+                    "segment_name": "Transaction Set Header",
+                    "loop_id": "ST_LOOP",
+                    "loop_name": "Transaction Set Header",
+                    "loop_usage": "R",
+                    "hierarchical_context": {
+                        "hl_id": "2",
+                        "hl_parent": "1",
+                        "hl_level": "22",
+                        "hl_level_name": "Subscriber",
+                        "hl_path": [
+                            "1",
+                            "2"
+                        ]
+                    }
+                },
+                {
+                    "segment_id": "HI",
+                    "x12_path": "/ISA_LOOP/GS_LOOP/ST_LOOP/ST",
+                    "elements": {
+                        "HI01": {
+                            "components": [
+                                "BK",
+                                "E119"
+                            ],
+                            "composite": true
+                        }
+                    },
+                    "segment_name": "Transaction Set Header",
+                    "loop_id": "ST_LOOP",
+                    "loop_name": "Transaction Set Header",
+                    "loop_usage": "R",
+                    "hierarchical_context": {
+                        "hl_id": "2",
+                        "hl_parent": "1",
+                        "hl_level": "22",
+                        "hl_level_name": "Subscriber",
+                        "hl_path": [
+                            "1",
+                            "2"
+                        ]
+                    }
+                },
+                {
+                    "segment_id": "LX",
+                    "x12_path": "/ISA_LOOP/GS_LOOP/ST_LOOP/ST",
+                    "elements": {
+                        "LX01": "1"
+                    },
+                    "segment_name": "Transaction Set Header",
+                    "loop_id": "ST_LOOP",
+                    "loop_name": "Transaction Set Header",
+                    "loop_usage": "R",
+                    "hierarchical_context": {
+                        "hl_id": "2",
+                        "hl_parent": "1",
+                        "hl_level": "22",
+                        "hl_level_name": "Subscriber",
+                        "hl_path": [
+                            "1",
+                            "2"
+                        ]
+                    }
+                },
+                {
+                    "segment_id": "SV1",
+                    "x12_path": "/ISA_LOOP/GS_LOOP/ST_LOOP/ST",
+                    "elements": {
+                        "SV101": {
+                            "components": [
+                                "HC",
+                                "99213"
+                            ],
+                            "composite": true
+                        },
+                        "SV102": "150",
+                        "SV103": "UN",
+                        "SV104": "1",
+                        "SV105": "",
+                        "SV106": "",
+                        "SV107": "1"
+                    },
+                    "segment_name": "Transaction Set Header",
+                    "loop_id": "ST_LOOP",
+                    "loop_name": "Transaction Set Header",
+                    "loop_usage": "R",
+                    "hierarchical_context": {
+                        "hl_id": "2",
+                        "hl_parent": "1",
+                        "hl_level": "22",
+                        "hl_level_name": "Subscriber",
+                        "hl_path": [
+                            "1",
+                            "2"
+                        ]
+                    }
+                },
+                {
+                    "segment_id": "DTP",
+                    "x12_path": "/ISA_LOOP/GS_LOOP/ST_LOOP/ST",
+                    "elements": {
+                        "DTP01": "472",
+                        "DTP02": "D8",
+                        "DTP03": "20230418"
+                    },
+                    "segment_name": "Transaction Set Header",
+                    "loop_id": "ST_LOOP",
+                    "loop_name": "Transaction Set Header",
+                    "loop_usage": "R",
+                    "hierarchical_context": {
+                        "hl_id": "2",
+                        "hl_parent": "1",
+                        "hl_level": "22",
+                        "hl_level_name": "Subscriber",
+                        "hl_path": [
+                            "1",
+                            "2"
+                        ]
+                    }
+                }
+            ],
+            "loops": {
+                "ISA_LOOP": {
+                    "loop_id": "ISA_LOOP",
+                    "segments": [],
+                    "loops": {
+                        "GS_LOOP": {
+                            "loop_id": "GS_LOOP",
+                            "segments": [],
+                            "loops": {
+                                "ST_LOOP": {
+                                    "loop_id": "ST_LOOP",
+                                    "segments": [
+                                        {
+                                            "segment_id": "ST",
+                                            "x12_path": "/ISA_LOOP/GS_LOOP/ST_LOOP/ST",
+                                            "elements": {
+                                                "ST01": "837",
+                                                "ST02": "0001",
+                                                "ST03": "005010X222A1"
+                                            },
+                                            "segment_name": "Transaction Set Header",
+                                            "loop_id": "ST_LOOP",
+                                            "loop_name": "Transaction Set Header",
+                                            "loop_usage": "R"
+                                        },
+                                        {
+                                            "segment_id": "BHT",
+                                            "x12_path": "/ISA_LOOP/GS_LOOP/ST_LOOP/ST",
+                                            "elements": {
+                                                "BHT01": "0019",
+                                                "BHT02": "00",
+                                                "BHT03": "0123",
+                                                "BHT04": "20230418",
+                                                "BHT05": "1230",
+                                                "BHT06": "CH"
+                                            },
+                                            "segment_name": "Transaction Set Header",
+                                            "loop_id": "ST_LOOP",
+                                            "loop_name": "Transaction Set Header",
+                                            "loop_usage": "R"
+                                        },
+                                        {
+                                            "segment_id": "NM1",
+                                            "x12_path": "/ISA_LOOP/GS_LOOP/ST_LOOP/ST",
+                                            "elements": {
+                                                "NM101": "41",
+                                                "NM102": "2",
+                                                "NM103": "SENDER NAME",
+                                                "NM104": "",
+                                                "NM105": "",
+                                                "NM106": "",
+                                                "NM107": "",
+                                                "NM108": "46",
+                                                "NM109": "1234567893"
+                                            },
+                                            "segment_name": "Transaction Set Header",
+                                            "loop_id": "ST_LOOP",
+                                            "loop_name": "Transaction Set Header",
+                                            "loop_usage": "R"
+                                        },
+                                        {
+                                            "segment_id": "PER",
+                                            "x12_path": "/ISA_LOOP/GS_LOOP/ST_LOOP/ST",
+                                            "elements": {
+                                                "PER01": "IC",
+                                                "PER02": "SENDER CONTACT",
+                                                "PER03": "TE",
+                                                "PER04": "5555555555"
+                                            },
+                                            "segment_name": "Transaction Set Header",
+                                            "loop_id": "ST_LOOP",
+                                            "loop_name": "Transaction Set Header",
+                                            "loop_usage": "R"
+                                        },
+                                        {
+                                            "segment_id": "NM1",
+                                            "x12_path": "/ISA_LOOP/GS_LOOP/ST_LOOP/ST",
+                                            "elements": {
+                                                "NM101": "40",
+                                                "NM102": "2",
+                                                "NM103": "RECEIVER NAME",
+                                                "NM104": "",
+                                                "NM105": "",
+                                                "NM106": "",
+                                                "NM107": "",
+                                                "NM108": "46",
+                                                "NM109": "9876543210"
+                                            },
+                                            "segment_name": "Transaction Set Header",
+                                            "loop_id": "ST_LOOP",
+                                            "loop_name": "Transaction Set Header",
+                                            "loop_usage": "R"
+                                        },
+                                        {
+                                            "segment_id": "HL",
+                                            "x12_path": "/ISA_LOOP/GS_LOOP/ST_LOOP/ST",
+                                            "elements": {
+                                                "HL01": "1",
+                                                "HL02": "",
+                                                "HL03": "20",
+                                                "HL04": "1"
+                                            },
+                                            "segment_name": "Transaction Set Header",
+                                            "loop_id": "ST_LOOP",
+                                            "loop_name": "Transaction Set Header",
+                                            "loop_usage": "R",
+                                            "hierarchical_context": {
+                                                "hl_id": "1",
+                                                "hl_parent": "",
+                                                "hl_level": "20",
+                                                "hl_level_name": "Information Source",
+                                                "hl_path": [
+                                                    "1"
+                                                ]
+                                            }
+                                        },
+                                        {
+                                            "segment_id": "PRV",
+                                            "x12_path": "/ISA_LOOP/GS_LOOP/ST_LOOP/ST",
+                                            "elements": {
+                                                "PRV01": "BI",
+                                                "PRV02": "PXC",
+                                                "PRV03": "207Q00000X"
+                                            },
+                                            "segment_name": "Transaction Set Header",
+                                            "loop_id": "ST_LOOP",
+                                            "loop_name": "Transaction Set Header",
+                                            "loop_usage": "R",
+                                            "hierarchical_context": {
+                                                "hl_id": "1",
+                                                "hl_parent": "",
+                                                "hl_level": "20",
+                                                "hl_level_name": "Information Source",
+                                                "hl_path": [
+                                                    "1"
+                                                ]
+                                            }
+                                        },
+                                        {
+                                            "segment_id": "NM1",
+                                            "x12_path": "/ISA_LOOP/GS_LOOP/ST_LOOP/ST",
+                                            "elements": {
+                                                "NM101": "85",
+                                                "NM102": "2",
+                                                "NM103": "BILLING PROVIDER",
+                                                "NM104": "",
+                                                "NM105": "",
+                                                "NM106": "",
+                                                "NM107": "",
+                                                "NM108": "XX",
+                                                "NM109": "1234567893"
+                                            },
+                                            "segment_name": "Transaction Set Header",
+                                            "loop_id": "ST_LOOP",
+                                            "loop_name": "Transaction Set Header",
+                                            "loop_usage": "R",
+                                            "hierarchical_context": {
+                                                "hl_id": "1",
+                                                "hl_parent": "",
+                                                "hl_level": "20",
+                                                "hl_level_name": "Information Source",
+                                                "hl_path": [
+                                                    "1"
+                                                ]
+                                            }
+                                        },
+                                        {
+                                            "segment_id": "N3",
+                                            "x12_path": "/ISA_LOOP/GS_LOOP/ST_LOOP/ST",
+                                            "elements": {
+                                                "N301": "123 MAIN ST"
+                                            },
+                                            "segment_name": "Transaction Set Header",
+                                            "loop_id": "ST_LOOP",
+                                            "loop_name": "Transaction Set Header",
+                                            "loop_usage": "R",
+                                            "hierarchical_context": {
+                                                "hl_id": "1",
+                                                "hl_parent": "",
+                                                "hl_level": "20",
+                                                "hl_level_name": "Information Source",
+                                                "hl_path": [
+                                                    "1"
+                                                ]
+                                            }
+                                        },
+                                        {
+                                            "segment_id": "N4",
+                                            "x12_path": "/ISA_LOOP/GS_LOOP/ST_LOOP/ST",
+                                            "elements": {
+                                                "N401": "ANYTOWN",
+                                                "N402": "NY",
+                                                "N403": "12345"
+                                            },
+                                            "segment_name": "Transaction Set Header",
+                                            "loop_id": "ST_LOOP",
+                                            "loop_name": "Transaction Set Header",
+                                            "loop_usage": "R",
+                                            "hierarchical_context": {
+                                                "hl_id": "1",
+                                                "hl_parent": "",
+                                                "hl_level": "20",
+                                                "hl_level_name": "Information Source",
+                                                "hl_path": [
+                                                    "1"
+                                                ]
+                                            }
+                                        },
+                                        {
+                                            "segment_id": "REF",
+                                            "x12_path": "/ISA_LOOP/GS_LOOP/ST_LOOP/ST",
+                                            "elements": {
+                                                "REF01": "EI",
+                                                "REF02": "123456789"
+                                            },
+                                            "segment_name": "Transaction Set Header",
+                                            "loop_id": "ST_LOOP",
+                                            "loop_name": "Transaction Set Header",
+                                            "loop_usage": "R",
+                                            "hierarchical_context": {
+                                                "hl_id": "1",
+                                                "hl_parent": "",
+                                                "hl_level": "20",
+                                                "hl_level_name": "Information Source",
+                                                "hl_path": [
+                                                    "1"
+                                                ]
+                                            }
+                                        },
+                                        {
+                                            "segment_id": "HL",
+                                            "x12_path": "/ISA_LOOP/GS_LOOP/ST_LOOP/ST",
+                                            "elements": {
+                                                "HL01": "2",
+                                                "HL02": "1",
+                                                "HL03": "22",
+                                                "HL04": "0"
+                                            },
+                                            "segment_name": "Transaction Set Header",
+                                            "loop_id": "ST_LOOP",
+                                            "loop_name": "Transaction Set Header",
+                                            "loop_usage": "R",
+                                            "hierarchical_context": {
+                                                "hl_id": "2",
+                                                "hl_parent": "1",
+                                                "hl_level": "22",
+                                                "hl_level_name": "Subscriber",
+                                                "hl_path": [
+                                                    "1",
+                                                    "2"
+                                                ]
+                                            }
+                                        },
+                                        {
+                                            "segment_id": "SBR",
+                                            "x12_path": "/ISA_LOOP/GS_LOOP/ST_LOOP/ST",
+                                            "elements": {
+                                                "SBR01": "P",
+                                                "SBR02": "18",
+                                                "SBR03": "",
+                                                "SBR04": "",
+                                                "SBR05": "",
+                                                "SBR06": "",
+                                                "SBR07": "",
+                                                "SBR08": "",
+                                                "SBR09": "CI"
+                                            },
+                                            "segment_name": "Transaction Set Header",
+                                            "loop_id": "ST_LOOP",
+                                            "loop_name": "Transaction Set Header",
+                                            "loop_usage": "R",
+                                            "hierarchical_context": {
+                                                "hl_id": "2",
+                                                "hl_parent": "1",
+                                                "hl_level": "22",
+                                                "hl_level_name": "Subscriber",
+                                                "hl_path": [
+                                                    "1",
+                                                    "2"
+                                                ]
+                                            }
+                                        },
+                                        {
+                                            "segment_id": "NM1",
+                                            "x12_path": "/ISA_LOOP/GS_LOOP/ST_LOOP/ST",
+                                            "elements": {
+                                                "NM101": "IL",
+                                                "NM102": "1",
+                                                "NM103": "DOE",
+                                                "NM104": "JOHN",
+                                                "NM105": "",
+                                                "NM106": "",
+                                                "NM107": "",
+                                                "NM108": "MI",
+                                                "NM109": "987654321"
+                                            },
+                                            "segment_name": "Transaction Set Header",
+                                            "loop_id": "ST_LOOP",
+                                            "loop_name": "Transaction Set Header",
+                                            "loop_usage": "R",
+                                            "hierarchical_context": {
+                                                "hl_id": "2",
+                                                "hl_parent": "1",
+                                                "hl_level": "22",
+                                                "hl_level_name": "Subscriber",
+                                                "hl_path": [
+                                                    "1",
+                                                    "2"
+                                                ]
+                                            }
+                                        },
+                                        {
+                                            "segment_id": "N3",
+                                            "x12_path": "/ISA_LOOP/GS_LOOP/ST_LOOP/ST",
+                                            "elements": {
+                                                "N301": "456 OAK AVE"
+                                            },
+                                            "segment_name": "Transaction Set Header",
+                                            "loop_id": "ST_LOOP",
+                                            "loop_name": "Transaction Set Header",
+                                            "loop_usage": "R",
+                                            "hierarchical_context": {
+                                                "hl_id": "2",
+                                                "hl_parent": "1",
+                                                "hl_level": "22",
+                                                "hl_level_name": "Subscriber",
+                                                "hl_path": [
+                                                    "1",
+                                                    "2"
+                                                ]
+                                            }
+                                        },
+                                        {
+                                            "segment_id": "N4",
+                                            "x12_path": "/ISA_LOOP/GS_LOOP/ST_LOOP/ST",
+                                            "elements": {
+                                                "N401": "SOMETOWN",
+                                                "N402": "NY",
+                                                "N403": "67890"
+                                            },
+                                            "segment_name": "Transaction Set Header",
+                                            "loop_id": "ST_LOOP",
+                                            "loop_name": "Transaction Set Header",
+                                            "loop_usage": "R",
+                                            "hierarchical_context": {
+                                                "hl_id": "2",
+                                                "hl_parent": "1",
+                                                "hl_level": "22",
+                                                "hl_level_name": "Subscriber",
+                                                "hl_path": [
+                                                    "1",
+                                                    "2"
+                                                ]
+                                            }
+                                        },
+                                        {
+                                            "segment_id": "DMG",
+                                            "x12_path": "/ISA_LOOP/GS_LOOP/ST_LOOP/ST",
+                                            "elements": {
+                                                "DMG01": "D8",
+                                                "DMG02": "19800101",
+                                                "DMG03": "M"
+                                            },
+                                            "segment_name": "Transaction Set Header",
+                                            "loop_id": "ST_LOOP",
+                                            "loop_name": "Transaction Set Header",
+                                            "loop_usage": "R",
+                                            "hierarchical_context": {
+                                                "hl_id": "2",
+                                                "hl_parent": "1",
+                                                "hl_level": "22",
+                                                "hl_level_name": "Subscriber",
+                                                "hl_path": [
+                                                    "1",
+                                                    "2"
+                                                ]
+                                            }
+                                        },
+                                        {
+                                            "segment_id": "NM1",
+                                            "x12_path": "/ISA_LOOP/GS_LOOP/ST_LOOP/ST",
+                                            "elements": {
+                                                "NM101": "PR",
+                                                "NM102": "2",
+                                                "NM103": "PAYER NAME",
+                                                "NM104": "",
+                                                "NM105": "",
+                                                "NM106": "",
+                                                "NM107": "",
+                                                "NM108": "PI",
+                                                "NM109": "12345"
+                                            },
+                                            "segment_name": "Transaction Set Header",
+                                            "loop_id": "ST_LOOP",
+                                            "loop_name": "Transaction Set Header",
+                                            "loop_usage": "R",
+                                            "hierarchical_context": {
+                                                "hl_id": "2",
+                                                "hl_parent": "1",
+                                                "hl_level": "22",
+                                                "hl_level_name": "Subscriber",
+                                                "hl_path": [
+                                                    "1",
+                                                    "2"
+                                                ]
+                                            }
+                                        },
+                                        {
+                                            "segment_id": "CLM",
+                                            "x12_path": "/ISA_LOOP/GS_LOOP/ST_LOOP/ST",
+                                            "elements": {
+                                                "CLM01": "CLM12345",
+                                                "CLM02": "150",
+                                                "CLM03": "",
+                                                "CLM04": "",
+                                                "CLM05": {
+                                                    "components": [
+                                                        "11",
+                                                        "B",
+                                                        "1"
+                                                    ],
+                                                    "composite": true
+                                                },
+                                                "CLM06": "Y",
+                                                "CLM07": "A",
+                                                "CLM08": "Y",
+                                                "CLM09": "I"
+                                            },
+                                            "segment_name": "Transaction Set Header",
+                                            "loop_id": "ST_LOOP",
+                                            "loop_name": "Transaction Set Header",
+                                            "loop_usage": "R",
+                                            "hierarchical_context": {
+                                                "hl_id": "2",
+                                                "hl_parent": "1",
+                                                "hl_level": "22",
+                                                "hl_level_name": "Subscriber",
+                                                "hl_path": [
+                                                    "1",
+                                                    "2"
+                                                ]
+                                            }
+                                        },
+                                        {
+                                            "segment_id": "HI",
+                                            "x12_path": "/ISA_LOOP/GS_LOOP/ST_LOOP/ST",
+                                            "elements": {
+                                                "HI01": {
+                                                    "components": [
+                                                        "BK",
+                                                        "E119"
+                                                    ],
+                                                    "composite": true
+                                                }
+                                            },
+                                            "segment_name": "Transaction Set Header",
+                                            "loop_id": "ST_LOOP",
+                                            "loop_name": "Transaction Set Header",
+                                            "loop_usage": "R",
+                                            "hierarchical_context": {
+                                                "hl_id": "2",
+                                                "hl_parent": "1",
+                                                "hl_level": "22",
+                                                "hl_level_name": "Subscriber",
+                                                "hl_path": [
+                                                    "1",
+                                                    "2"
+                                                ]
+                                            }
+                                        },
+                                        {
+                                            "segment_id": "LX",
+                                            "x12_path": "/ISA_LOOP/GS_LOOP/ST_LOOP/ST",
+                                            "elements": {
+                                                "LX01": "1"
+                                            },
+                                            "segment_name": "Transaction Set Header",
+                                            "loop_id": "ST_LOOP",
+                                            "loop_name": "Transaction Set Header",
+                                            "loop_usage": "R",
+                                            "hierarchical_context": {
+                                                "hl_id": "2",
+                                                "hl_parent": "1",
+                                                "hl_level": "22",
+                                                "hl_level_name": "Subscriber",
+                                                "hl_path": [
+                                                    "1",
+                                                    "2"
+                                                ]
+                                            }
+                                        },
+                                        {
+                                            "segment_id": "SV1",
+                                            "x12_path": "/ISA_LOOP/GS_LOOP/ST_LOOP/ST",
+                                            "elements": {
+                                                "SV101": {
+                                                    "components": [
+                                                        "HC",
+                                                        "99213"
+                                                    ],
+                                                    "composite": true
+                                                },
+                                                "SV102": "150",
+                                                "SV103": "UN",
+                                                "SV104": "1",
+                                                "SV105": "",
+                                                "SV106": "",
+                                                "SV107": "1"
+                                            },
+                                            "segment_name": "Transaction Set Header",
+                                            "loop_id": "ST_LOOP",
+                                            "loop_name": "Transaction Set Header",
+                                            "loop_usage": "R",
+                                            "hierarchical_context": {
+                                                "hl_id": "2",
+                                                "hl_parent": "1",
+                                                "hl_level": "22",
+                                                "hl_level_name": "Subscriber",
+                                                "hl_path": [
+                                                    "1",
+                                                    "2"
+                                                ]
+                                            }
+                                        },
+                                        {
+                                            "segment_id": "DTP",
+                                            "x12_path": "/ISA_LOOP/GS_LOOP/ST_LOOP/ST",
+                                            "elements": {
+                                                "DTP01": "472",
+                                                "DTP02": "D8",
+                                                "DTP03": "20230418"
+                                            },
+                                            "segment_name": "Transaction Set Header",
+                                            "loop_id": "ST_LOOP",
+                                            "loop_name": "Transaction Set Header",
+                                            "loop_usage": "R",
+                                            "hierarchical_context": {
+                                                "hl_id": "2",
+                                                "hl_parent": "1",
+                                                "hl_level": "22",
+                                                "hl_level_name": "Subscriber",
+                                                "hl_path": [
+                                                    "1",
+                                                    "2"
+                                                ]
+                                            }
+                                        }
+                                    ],
+                                    "loops": {}
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "hierarchical_tree": {
+                "1": {
+                    "parent": "",
+                    "level": "20",
+                    "level_name": "Information Source",
+                    "has_child": true,
+                    "children": [
+                        "2"
+                    ],
+                    "segment_start": 5
+                },
+                "2": {
+                    "parent": "1",
+                    "level": "22",
+                    "level_name": "Subscriber",
+                    "has_child": false,
+                    "children": [],
+                    "segment_start": 11
+                }
+            }
+        }
+    ],
+    "map_file": "837.5010.X222.A1.xml"
+}
